@@ -1,0 +1,10 @@
+# Pastas do ambiente virtual
+venv/
+.env/
+DRINKS/
+
+# Arquivos de cache do Python
+__pycache__/
+
+# Configurações do editor
+.idea/
